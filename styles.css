@@ -1,0 +1,29 @@
+:root{
+    /*--col1: #3498db;
+    --col2: #2ecc71;
+    --col3: #e74c3c;*/
+}
+body{
+    display: flex;
+}
+.box1{
+    width: 300px;
+    height: 250px;
+    padding: 10px;
+    margin: 20px;
+    background-color: var(--col1,red);
+}
+.box2{
+    width: 300px;
+    height: 250px;
+    padding: 10px;
+    margin: 20px;
+    background-color: var(--col2,black);
+}
+.box3{
+    width: 300px;
+    height: 250px;
+    padding: 10px;
+    margin: 20px;
+    background-color: var(--col3,yellow);
+}

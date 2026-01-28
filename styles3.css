@@ -1,0 +1,63 @@
+:root{
+    --col1: #3498db;
+    --col2: #2ecc71;
+    --col3: #e74c3c;
+    --col4: #9b59b6;
+    --col5: #f1c40f;
+}
+body{
+    padding: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: row-reverse;
+    flex-wrap: wrap-reverse;
+}
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: var(--col1);
+    align-content: center;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 25px;
+    flex-shrink: 0;
+}
+.box2{
+    width: 100px;
+    height: 100px;
+    background-color: var(--col2);
+    align-content: center;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 25px;
+}
+.box3{
+    width: 100px;
+    height: 100px;
+    background-color: var(--col3);
+    align-content: center;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 25px;
+    flex-shrink: 0;
+}
+.box4{
+    width: 100px;
+    height: 100px;
+    background-color: var(--col4);
+    align-content: center;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 25px;
+}
+.box5{
+    width: 100px;
+    height: 100px;
+    background-color: var(--col5);
+    align-content: center;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 25px;
+    flex-shrink: 0;
+}

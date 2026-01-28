@@ -1,0 +1,22 @@
+.box{
+    text-align: center;
+    text-decoration: none;
+    width: 500px;
+    height: 500px;
+    padding: 10px;
+    margin: 250px;
+    background-color: blue;
+}
+.boxx{
+    text-align: left;
+    text-decoration: underline;
+    color: purple;
+    width: 450px;
+    height: 200px;
+    padding: 10px;
+    margin: 20px;
+    background-color: white;
+}
+button{
+    color: blueviolet;
+}
